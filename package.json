@@ -1,0 +1,19 @@
+{
+  "name": "ireview",
+  "version": "1.0.0",
+  "description": "A sleek customer feedback collection and analysis platform with Google Reviews integration",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "feedback",
+    "reviews",
+    "customer-feedback",
+    "analytics",
+    "NPS"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
